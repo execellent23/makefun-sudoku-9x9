@@ -23,6 +23,7 @@ def _write(data, stem):
         sys.stdout.buffer.write(data)
 
 
+# Bitmask tables: row, column and box index for each of the 81 cells.
 ROWS = [i // 9 for i in range(81)]
 COLS = [i % 9 for i in range(81)]
 BOXS = [(i // 27) * 3 + (i % 9) // 3 for i in range(81)]
